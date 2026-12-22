@@ -4,6 +4,7 @@ A lightweight, hardware-independent **ST7735 / ST7735S** TFT display driver, pur
 
 
 [![CI and unity-test](https://github.com/DrGebb/STM32H750-ST7735-Driver-CI/actions/workflows/ci.yml/badge.svg)](https://github.com/DrGebb/STM32H750-ST7735-Driver-CI/actions/workflows/ci.yml)
+![Toolchain](https://img.shields.io/badge/Toolchain-AC6%20V6.24-0091BD)
 ![CMSIS-Toolbox](https://img.shields.io/badge/CMSIS--Toolbox-2.16.0-0091BD)
 [![Tests](https://img.shields.io/badge/Unity%20Tests-37%2F37%20PASS%20(FVP%20M7)-2EA44F)](https://github.com/DrGebb/STM32H750-ST7735-Driver-CI/actions/runs/50632892334/attempts/1#summary-156235566150)
 ![License](https://img.shields.io/badge/Target-STM32H750VBT6-03234B)
