@@ -339,32 +339,28 @@ The original code in this repository (the `st7735_core` layer — driver, fonts,
 
 ### Third-party components
 
-Build-time CMSIS pack components and ST generated files committed under `STM32CubeMX/` remain under their own licenses and are not relicensed by MIT:
+CMSIS pack components used at build time and ST-generated files committed under `STM32CubeMX/` remain under their own licenses and are not relicensed under MIT:
 
 | **Component** | **Source** | **License** |
 |---|---|---|
 | CMSIS-Core / CMSIS-RTOS2 API | `ARM::CMSIS@6.4.0` | Apache-2.0 |
 | Keil RTX5 RTOS | `ARM::CMSIS-RTX@5.9.1` | Apache-2.0 |
-| Unity test framework | `Arm-Packs::Unity@1.0.0` | Per-pack license |
+| Unity test framework | `Arm-Packs::Unity@1.0.0` | MIT  |
 | STM32H7xx device headers & startup | `Keil::STM32H7xx_DFP@4.1.3` | Per-pack license (ST) |
 | MPS2 Cortex-M7 BSP | `Keil::V2M-MPS2_CMx_BSP@1.8.2` | Per-pack license (Keil) |
 | STM32H7xx LL drivers & CubeMX-generated config | Committed in `STM32CubeMX/` | BSD-3-Clause (ST) |
 
-When redistributing source or binaries, retain the license notices of these components. Do not strip the ST copyright headers from the LL driver files in `STM32CubeMX/Drivers/` — they are required by the ST license.
-
-### Prebuilt CI artifacts
-
-They were built with Arm Compiler for Embedded under the **MDK-Community (non-commercial)** license and contain linked runtime portions of RTX5 (Apache-2.0) and the Arm C library that remain under their respective licenses.
-
-**For commercial use, do not rely on prebuilt artifacts — obtain an Arm license (MDK Essential / Professional) and rebuild from source.**
+When redistributing, retain the license notices of these components. Do not remove the ST copyright headers from the LL driver files in `STM32CubeMX/Drivers/`, as the ST license requires them.
 
 ### Toolchain notice
 
-Built and tested with Keil MDK v6 (CMSIS-Toolbox) and Arm Virtual Hardware (FVP).
+Built and tested with Keil MDK v6 (CMSIS-Toolbox), Arm Compiler for Embedded and Arm Virtual Hardware (FVP) under the **MDK-Community (non-commercial)** license.
 
-Arm tools are free for **non-commercial** use (MDK-Community); commercial use requires a paid Arm license:
+MDK-Community is free for **non-commercial** use only; commercial use requires a paid Arm license (MDK Essential / Professional):
 
 - [**Keil MDK**](https://www.keil.arm.com/keil-mdk)
 - [**Arm Virtual Hardware EULA**](https://www.arm.com/company/policies/terms-and-conditions/arm-virtual-hardware-eula)
 
-This notice covers the build tools only and does not affect the license of the code in this repository.
+No prebuilt firmware is distributed. Build it from source with your own toolchain and license.
+
+This notice covers the build tools only and does not change the license of the code in this repository.
