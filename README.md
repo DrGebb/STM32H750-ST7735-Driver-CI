@@ -8,7 +8,7 @@ A lightweight, hardware-independent **ST7735 / ST7735S** TFT display driver, pur
 ![CMSIS-Toolbox](https://img.shields.io/badge/CMSIS--Toolbox-2.16.0-0091BD)
 [![Tests](https://img.shields.io/badge/Unity%20Tests-37%2F37%20PASS%20(FVP%20M7)-2EA44F)](https://github.com/DrGebb/STM32H750-ST7735-Driver-CI/actions/runs/50632892334/attempts/1#summary-156235566150)
 ![License](https://img.shields.io/badge/Target-STM32H750VBT6-03234B)
-[![License](https://img.shields.io/github/license/DrGebb/REPOSITORY?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/github/license/DrGebb/STM32H750-ST7735-Driver-CI?style=flat-square)](LICENSE)
 ---
 
 ### Video Demonstration
@@ -353,8 +353,6 @@ Build-time CMSIS pack components and ST generated files committed under `STM32Cu
 When redistributing source or binaries, retain the license notices of these components. Do not strip the ST copyright headers from the LL driver files in `STM32CubeMX/Drivers/` — they are required by the ST license.
 
 ### Prebuilt CI artifacts
-
-The `.axf` / `.hex` / `.map` artifacts uploaded by the GitHub Actions workflow are provided **as-is, for evaluation and non-commercial use only**.
 
 They were built with Arm Compiler for Embedded under the **MDK-Community (non-commercial)** license and contain linked runtime portions of RTX5 (Apache-2.0) and the Arm C library that remain under their respective licenses.
 
