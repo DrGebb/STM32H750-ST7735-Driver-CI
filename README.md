@@ -26,7 +26,7 @@ A lightweight, hardware-independent **ST7735 / ST7735S** TFT display driver, pur
 - **Near-zero static RAM (direct-to-GRAM)** — no full or partial framebuffer required; total persistent driver state is **~64–68 bytes** instead of 25.6 KB.
 - **99.9% SPI4 wire saturation** — measured **164 ms** for 10 full `80×160` RGB565 frames @ 12.5 MHz (**163.84 ms** theoretical physical minimum, ~61 FPS).
 - **Zero `malloc`, zero `float`, zero `sprintf`** — pure integer math (including Bresenham lines, midpoint circles, scanline triangles, RGB565 blending, integer Q7 trig, and numeric formatting safe down to `INT32_MIN`).
-- **Automated quality gate in GitHub Actions** — every push/PR builds and executes **37 Unity 2.5.0 tests** on headless **Arm FVP Cortex-M7**, publishes interactive **JUnit XML** reports and PR annotations, and **only** builds & archives the Release firmware (`.axf`, `.hex`, `.map`, `build-info.txt`) when every test passes.
+- **Automated quality gate in GitHub Actions** — every push/PR builds and executes **37 Unity 2.5.0 tests** on headless **Arm FVP Cortex-M7**, publishes interactive **JUnit XML** reports and PR annotations, and **only** builds & archives when every test passes.
 
 ---
 
